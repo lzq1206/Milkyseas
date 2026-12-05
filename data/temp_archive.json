@@ -1,0 +1,5243 @@
+{
+  "meta": {
+    "generated_at": "2026-12-05T08:08:58+00:00",
+    "generated_date": "2026-12-05",
+    "keep_days": 30,
+    "note": "Rolling 30-day temperature archive used for warming trend calibration."
+  },
+  "cities": {
+    "大连市": [
+      {
+        "date": "2026-11-06",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.004,
+        "sea_surface_temperature": 15.421,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.704,
+        "sea_surface_temperature": 15.042,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.346,
+        "sea_surface_temperature": 14.908,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.792,
+        "sea_surface_temperature": 14.579,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.654,
+        "sea_surface_temperature": 14.454,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 11.354,
+        "sea_surface_temperature": 14.346,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 12.1,
+        "sea_surface_temperature": 14.204,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 11.921,
+        "sea_surface_temperature": 14.425,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.85,
+        "sea_surface_temperature": 14.333,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.579,
+        "sea_surface_temperature": 13.775,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.217,
+        "sea_surface_temperature": 13.3,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.15,
+        "sea_surface_temperature": 12.992,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.517,
+        "sea_surface_temperature": 12.875,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": -0.083,
+        "sea_surface_temperature": 12.746,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.287,
+        "sea_surface_temperature": 12.608,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.742,
+        "sea_surface_temperature": 12.471,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 0.546,
+        "sea_surface_temperature": 12.329,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.742,
+        "sea_surface_temperature": 12.408,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.7,
+        "sea_surface_temperature": 12.421,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.842,
+        "sea_surface_temperature": 12.525,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.954,
+        "sea_surface_temperature": 12.363,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.15,
+        "sea_surface_temperature": 12.233,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.842,
+        "sea_surface_temperature": 12.283,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.737,
+        "sea_surface_temperature": 12.05,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.5,
+        "sea_surface_temperature": 12.021,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.537,
+        "sea_surface_temperature": 11.646,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "大连市",
+        "province": "辽宁",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.592,
+        "sea_surface_temperature": 11.65,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "秦皇岛": [
+      {
+        "date": "2026-11-06",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.188,
+        "sea_surface_temperature": 13.612,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.883,
+        "sea_surface_temperature": 12.838,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": -3.1,
+        "sea_surface_temperature": 11.438,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": -5.458,
+        "sea_surface_temperature": 10.558,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 0.633,
+        "sea_surface_temperature": 10.267,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.771,
+        "sea_surface_temperature": 10.142,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.342,
+        "sea_surface_temperature": 10.2,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.321,
+        "sea_surface_temperature": 10.329,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.558,
+        "sea_surface_temperature": 10.471,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.142,
+        "sea_surface_temperature": 10.146,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.321,
+        "sea_surface_temperature": 9.796,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.05,
+        "sea_surface_temperature": 9.621,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.133,
+        "sea_surface_temperature": 9.125,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.067,
+        "sea_surface_temperature": 8.45,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": -0.475,
+        "sea_surface_temperature": 8.183,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.579,
+        "sea_surface_temperature": 7.925,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.508,
+        "sea_surface_temperature": 7.867,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": -0.871,
+        "sea_surface_temperature": 7.429,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.45,
+        "sea_surface_temperature": 7.079,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.375,
+        "sea_surface_temperature": 7.188,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.621,
+        "sea_surface_temperature": 7.404,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.754,
+        "sea_surface_temperature": 7.292,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.825,
+        "sea_surface_temperature": 7.15,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.242,
+        "sea_surface_temperature": 7.15,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.925,
+        "sea_surface_temperature": 7.154,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.696,
+        "sea_surface_temperature": 7.3,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.287,
+        "sea_surface_temperature": 6.8,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "秦皇岛",
+        "province": "河北",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 0.892,
+        "sea_surface_temperature": 6.396,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "天津市": [
+      {
+        "date": "2026-11-06",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.704,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.429,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 1.312,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.812,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.208,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.508,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.65,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.358,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.925,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.071,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.287,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.121,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.196,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.837,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.038,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.046,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.279,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.517,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 2.038,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.446,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.537,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.092,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.6,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.829,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.617,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.388,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.475,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.592,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "天津市",
+        "province": "天津",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.479,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "东营市": [
+      {
+        "date": "2026-11-06",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 11.363,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 12.088,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.525,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.679,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.921,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.858,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.833,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.104,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.858,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.525,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.783,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.808,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.304,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.3,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.125,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.271,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 5.483,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.154,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 3.292,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.046,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.296,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.946,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 4.479,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 6.85,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 9.387,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.454,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 10.317,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 7.233,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "东营市",
+        "province": "山东",
+        "group": "渤海/黄海北部",
+        "temperature_2m": 8.588,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "青岛市": [
+      {
+        "date": "2026-11-06",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.938,
+        "sea_surface_temperature": 19.025,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.983,
+        "sea_surface_temperature": 18.817,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.025,
+        "sea_surface_temperature": 18.6,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 7.125,
+        "sea_surface_temperature": 18.367,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.554,
+        "sea_surface_temperature": 18.113,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.154,
+        "sea_surface_temperature": 17.904,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 12.867,
+        "sea_surface_temperature": 17.654,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.287,
+        "sea_surface_temperature": 17.329,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.787,
+        "sea_surface_temperature": 17.217,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.704,
+        "sea_surface_temperature": 17.171,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.675,
+        "sea_surface_temperature": 17.092,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.308,
+        "sea_surface_temperature": 16.946,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.883,
+        "sea_surface_temperature": 16.729,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.004,
+        "sea_surface_temperature": 16.179,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.013,
+        "sea_surface_temperature": 15.717,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 4.854,
+        "sea_surface_temperature": 15.346,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 7.758,
+        "sea_surface_temperature": 15.175,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.333,
+        "sea_surface_temperature": 14.896,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 4.758,
+        "sea_surface_temperature": 14.475,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.175,
+        "sea_surface_temperature": 14.088,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.088,
+        "sea_surface_temperature": 13.908,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.95,
+        "sea_surface_temperature": 13.838,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.725,
+        "sea_surface_temperature": 13.612,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 8.438,
+        "sea_surface_temperature": 13.467,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 12.667,
+        "sea_surface_temperature": 13.417,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.354,
+        "sea_surface_temperature": 13.321,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.267,
+        "sea_surface_temperature": 13.471,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.354,
+        "sea_surface_temperature": 13.171,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "青岛市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.567,
+        "sea_surface_temperature": 13.287,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "威海市": [
+      {
+        "date": "2026-11-06",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.692,
+        "sea_surface_temperature": 17.308,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.721,
+        "sea_surface_temperature": 17.008,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.25,
+        "sea_surface_temperature": 16.796,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 7.513,
+        "sea_surface_temperature": 16.408,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.887,
+        "sea_surface_temperature": 15.963,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.308,
+        "sea_surface_temperature": 15.833,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.154,
+        "sea_surface_temperature": 15.729,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.812,
+        "sea_surface_temperature": 15.7,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 13.754,
+        "sea_surface_temperature": 15.688,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.471,
+        "sea_surface_temperature": 15.5,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.254,
+        "sea_surface_temperature": 15.183,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.183,
+        "sea_surface_temperature": 14.854,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.9,
+        "sea_surface_temperature": 14.342,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 4.562,
+        "sea_surface_temperature": 13.496,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 3.533,
+        "sea_surface_temperature": 12.692,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 2.567,
+        "sea_surface_temperature": 12.233,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 3.654,
+        "sea_surface_temperature": 11.917,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 8.938,
+        "sea_surface_temperature": 11.912,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 3.283,
+        "sea_surface_temperature": 11.454,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.079,
+        "sea_surface_temperature": 11.062,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.233,
+        "sea_surface_temperature": 11.071,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 9.688,
+        "sea_surface_temperature": 11.238,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.092,
+        "sea_surface_temperature": 10.842,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 6.996,
+        "sea_surface_temperature": 10.446,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.892,
+        "sea_surface_temperature": 10.492,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 8.883,
+        "sea_surface_temperature": 10.363,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 10.858,
+        "sea_surface_temperature": 10.442,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 7.412,
+        "sea_surface_temperature": 10.125,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "威海市",
+        "province": "山东",
+        "group": "黄海",
+        "temperature_2m": 11.446,
+        "sea_surface_temperature": 10.2,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "舟山市": [
+      {
+        "date": "2026-11-06",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.262,
+        "sea_surface_temperature": 20.825,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.329,
+        "sea_surface_temperature": 20.7,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.55,
+        "sea_surface_temperature": 20.308,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.35,
+        "sea_surface_temperature": 20.663,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.633,
+        "sea_surface_temperature": 19.921,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.688,
+        "sea_surface_temperature": 18.933,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.096,
+        "sea_surface_temperature": 19.308,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.425,
+        "sea_surface_temperature": 19.429,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.738,
+        "sea_surface_temperature": 19.404,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.125,
+        "sea_surface_temperature": 19.0,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.688,
+        "sea_surface_temperature": 18.3,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 15.9,
+        "sea_surface_temperature": 17.962,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.863,
+        "sea_surface_temperature": 18.054,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.608,
+        "sea_surface_temperature": 17.583,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.208,
+        "sea_surface_temperature": 17.562,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.679,
+        "sea_surface_temperature": 16.617,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.371,
+        "sea_surface_temperature": 16.629,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 15.946,
+        "sea_surface_temperature": 16.521,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.208,
+        "sea_surface_temperature": 16.879,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.742,
+        "sea_surface_temperature": 16.721,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.758,
+        "sea_surface_temperature": 16.175,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.717,
+        "sea_surface_temperature": 16.467,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.925,
+        "sea_surface_temperature": 16.554,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.188,
+        "sea_surface_temperature": 15.875,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 15.671,
+        "sea_surface_temperature": 16.6,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.721,
+        "sea_surface_temperature": 16.542,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.917,
+        "sea_surface_temperature": 16.312,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.113,
+        "sea_surface_temperature": 16.567,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "舟山市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 20.167,
+        "sea_surface_temperature": 16.908,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "台州市": [
+      {
+        "date": "2026-11-06",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.988,
+        "sea_surface_temperature": 21.775,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.258,
+        "sea_surface_temperature": 21.425,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.571,
+        "sea_surface_temperature": 21.087,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.217,
+        "sea_surface_temperature": 20.996,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 11.371,
+        "sea_surface_temperature": 19.867,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.592,
+        "sea_surface_temperature": 19.354,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.425,
+        "sea_surface_temperature": 19.333,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.771,
+        "sea_surface_temperature": 19.608,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.9,
+        "sea_surface_temperature": 19.646,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.279,
+        "sea_surface_temperature": 19.667,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.587,
+        "sea_surface_temperature": 19.567,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.429,
+        "sea_surface_temperature": 19.462,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.692,
+        "sea_surface_temperature": 19.146,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.875,
+        "sea_surface_temperature": 18.496,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.775,
+        "sea_surface_temperature": 17.913,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.733,
+        "sea_surface_temperature": 17.583,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.471,
+        "sea_surface_temperature": 17.363,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.463,
+        "sea_surface_temperature": 17.363,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.583,
+        "sea_surface_temperature": 17.108,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.267,
+        "sea_surface_temperature": 16.512,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 11.963,
+        "sea_surface_temperature": 16.479,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.071,
+        "sea_surface_temperature": 16.721,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.654,
+        "sea_surface_temperature": 16.683,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.767,
+        "sea_surface_temperature": 16.471,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.775,
+        "sea_surface_temperature": 16.396,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.271,
+        "sea_surface_temperature": 16.658,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.142,
+        "sea_surface_temperature": 16.983,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.179,
+        "sea_surface_temperature": 16.946,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "台州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 21.85,
+        "sea_surface_temperature": 17.196,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "温州市": [
+      {
+        "date": "2026-11-06",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.679,
+        "sea_surface_temperature": 23.308,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.05,
+        "sea_surface_temperature": 23.413,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.562,
+        "sea_surface_temperature": 23.508,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 15.675,
+        "sea_surface_temperature": 23.15,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.146,
+        "sea_surface_temperature": 22.942,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.058,
+        "sea_surface_temperature": 22.792,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.717,
+        "sea_surface_temperature": 22.442,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 20.988,
+        "sea_surface_temperature": 22.729,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.858,
+        "sea_surface_temperature": 22.488,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.288,
+        "sea_surface_temperature": 22.35,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.146,
+        "sea_surface_temperature": 22.271,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.104,
+        "sea_surface_temperature": 22.137,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.383,
+        "sea_surface_temperature": 21.996,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.537,
+        "sea_surface_temperature": 21.921,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.592,
+        "sea_surface_temperature": 21.529,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.158,
+        "sea_surface_temperature": 21.438,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.858,
+        "sea_surface_temperature": 21.354,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.312,
+        "sea_surface_temperature": 21.25,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.458,
+        "sea_surface_temperature": 21.175,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.963,
+        "sea_surface_temperature": 21.392,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.55,
+        "sea_surface_temperature": 21.567,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.704,
+        "sea_surface_temperature": 21.929,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.483,
+        "sea_surface_temperature": 21.979,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 11.95,
+        "sea_surface_temperature": 21.596,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.55,
+        "sea_surface_temperature": 21.363,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.15,
+        "sea_surface_temperature": 21.175,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.483,
+        "sea_surface_temperature": 21.0,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.775,
+        "sea_surface_temperature": 20.633,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "温州市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 21.383,
+        "sea_surface_temperature": 20.587,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "宁波市": [
+      {
+        "date": "2026-11-06",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.308,
+        "sea_surface_temperature": 20.092,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.904,
+        "sea_surface_temperature": 19.846,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.913,
+        "sea_surface_temperature": 19.538,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.242,
+        "sea_surface_temperature": 19.175,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.338,
+        "sea_surface_temperature": 18.012,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.533,
+        "sea_surface_temperature": 17.587,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.788,
+        "sea_surface_temperature": 17.542,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.929,
+        "sea_surface_temperature": 17.629,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 18.771,
+        "sea_surface_temperature": 17.704,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.529,
+        "sea_surface_temperature": 17.812,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.038,
+        "sea_surface_temperature": 17.7,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 15.692,
+        "sea_surface_temperature": 17.625,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.517,
+        "sea_surface_temperature": 17.429,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.758,
+        "sea_surface_temperature": 16.621,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.079,
+        "sea_surface_temperature": 15.883,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 9.146,
+        "sea_surface_temperature": 15.642,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.475,
+        "sea_surface_temperature": 15.613,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.333,
+        "sea_surface_temperature": 15.762,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 11.329,
+        "sea_surface_temperature": 16.108,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 8.517,
+        "sea_surface_temperature": 15.75,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 12.833,
+        "sea_surface_temperature": 16.075,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.45,
+        "sea_surface_temperature": 15.746,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 13.004,
+        "sea_surface_temperature": 15.817,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 10.542,
+        "sea_surface_temperature": 15.575,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 14.387,
+        "sea_surface_temperature": 16.05,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 16.533,
+        "sea_surface_temperature": 16.512,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 19.004,
+        "sea_surface_temperature": 16.267,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 17.667,
+        "sea_surface_temperature": 15.621,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "宁波市",
+        "province": "浙江",
+        "group": "东海",
+        "temperature_2m": 22.442,
+        "sea_surface_temperature": 16.25,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "平潭县": [
+      {
+        "date": "2026-11-06",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.379,
+        "sea_surface_temperature": 24.208,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.575,
+        "sea_surface_temperature": 23.954,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.842,
+        "sea_surface_temperature": 23.788,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.354,
+        "sea_surface_temperature": 23.6,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.45,
+        "sea_surface_temperature": 22.554,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 19.458,
+        "sea_surface_temperature": 22.137,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 20.925,
+        "sea_surface_temperature": 22.158,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.512,
+        "sea_surface_temperature": 22.396,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.071,
+        "sea_surface_temperature": 22.4,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.738,
+        "sea_surface_temperature": 22.413,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.346,
+        "sea_surface_temperature": 22.367,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.971,
+        "sea_surface_temperature": 22.238,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 20.863,
+        "sea_surface_temperature": 22.363,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.317,
+        "sea_surface_temperature": 22.012,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.858,
+        "sea_surface_temperature": 21.342,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.979,
+        "sea_surface_temperature": 20.729,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.729,
+        "sea_surface_temperature": 20.458,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.488,
+        "sea_surface_temperature": 20.488,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.212,
+        "sea_surface_temperature": 20.629,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.267,
+        "sea_surface_temperature": 20.108,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.192,
+        "sea_surface_temperature": 19.596,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.292,
+        "sea_surface_temperature": 19.617,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.696,
+        "sea_surface_temperature": 19.725,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.858,
+        "sea_surface_temperature": 19.896,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.25,
+        "sea_surface_temperature": 19.738,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 19.442,
+        "sea_surface_temperature": 19.646,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.229,
+        "sea_surface_temperature": 20.008,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.312,
+        "sea_surface_temperature": 20.654,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "平潭县",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.262,
+        "sea_surface_temperature": 20.942,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "宁德市": [
+      {
+        "date": "2026-11-06",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 20.267,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 19.246,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 21.212,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 19.979,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 14.058,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 16.342,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 19.017,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 21.354,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 21.008,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 20.2,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 19.238,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 20.042,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 18.942,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 15.442,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 13.238,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 12.558,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 13.213,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 16.887,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 15.808,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 12.721,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 14.925,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 16.567,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 16.667,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 14.475,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 14.996,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 17.938,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 20.483,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 19.992,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "宁德市",
+        "province": "福建",
+        "group": "东海/台湾海峡",
+        "temperature_2m": 22.425,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "厦门市": [
+      {
+        "date": "2026-11-06",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 25.188,
+        "sea_surface_temperature": 25.546,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 24.15,
+        "sea_surface_temperature": 25.3,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 24.725,
+        "sea_surface_temperature": 25.075,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.192,
+        "sea_surface_temperature": 24.887,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.9,
+        "sea_surface_temperature": 24.254,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 20.246,
+        "sea_surface_temperature": 23.504,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.083,
+        "sea_surface_temperature": 23.488,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.25,
+        "sea_surface_temperature": 23.746,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.05,
+        "sea_surface_temperature": 23.512,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.696,
+        "sea_surface_temperature": 23.671,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.375,
+        "sea_surface_temperature": 23.679,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.392,
+        "sea_surface_temperature": 23.688,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.025,
+        "sea_surface_temperature": 23.867,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 19.258,
+        "sea_surface_temperature": 23.725,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.212,
+        "sea_surface_temperature": 22.917,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.133,
+        "sea_surface_temperature": 22.363,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.108,
+        "sea_surface_temperature": 21.779,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 19.271,
+        "sea_surface_temperature": 21.629,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.85,
+        "sea_surface_temperature": 21.617,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 15.733,
+        "sea_surface_temperature": 20.979,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.296,
+        "sea_surface_temperature": 20.738,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.371,
+        "sea_surface_temperature": 21.142,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.558,
+        "sea_surface_temperature": 21.113,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.971,
+        "sea_surface_temperature": 20.883,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.387,
+        "sea_surface_temperature": 20.75,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.533,
+        "sea_surface_temperature": 20.875,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.175,
+        "sea_surface_temperature": 21.096,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.392,
+        "sea_surface_temperature": 21.6,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "厦门市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.504,
+        "sea_surface_temperature": 21.821,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "泉州市": [
+      {
+        "date": "2026-11-06",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 24.458,
+        "sea_surface_temperature": 24.667,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.267,
+        "sea_surface_temperature": 24.467,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 24.688,
+        "sea_surface_temperature": 24.167,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.621,
+        "sea_surface_temperature": 24.033,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.438,
+        "sea_surface_temperature": 23.292,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 19.633,
+        "sea_surface_temperature": 22.517,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.087,
+        "sea_surface_temperature": 22.258,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 24.212,
+        "sea_surface_temperature": 22.4,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.038,
+        "sea_surface_temperature": 22.45,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.533,
+        "sea_surface_temperature": 22.488,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.163,
+        "sea_surface_temperature": 22.567,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.667,
+        "sea_surface_temperature": 22.479,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 21.558,
+        "sea_surface_temperature": 22.583,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.663,
+        "sea_surface_temperature": 22.492,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.262,
+        "sea_surface_temperature": 21.804,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 15.608,
+        "sea_surface_temperature": 21.254,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.596,
+        "sea_surface_temperature": 20.671,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.583,
+        "sea_surface_temperature": 20.496,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.212,
+        "sea_surface_temperature": 20.413,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 15.104,
+        "sea_surface_temperature": 19.746,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 16.133,
+        "sea_surface_temperature": 19.538,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.05,
+        "sea_surface_temperature": 19.917,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.075,
+        "sea_surface_temperature": 19.946,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.675,
+        "sea_surface_temperature": 19.762,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 17.137,
+        "sea_surface_temperature": 19.629,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 18.442,
+        "sea_surface_temperature": 19.913,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 20.896,
+        "sea_surface_temperature": 20.25,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 22.946,
+        "sea_surface_temperature": 20.9,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "泉州市",
+        "province": "福建",
+        "group": "台湾海峡",
+        "temperature_2m": 23.217,
+        "sea_surface_temperature": 21.3,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "深圳市": [
+      {
+        "date": "2026-11-06",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.942,
+        "sea_surface_temperature": 28.333,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.087,
+        "sea_surface_temperature": 28.25,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.483,
+        "sea_surface_temperature": 28.125,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.85,
+        "sea_surface_temperature": 27.692,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.783,
+        "sea_surface_temperature": 26.337,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.892,
+        "sea_surface_temperature": 25.438,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.904,
+        "sea_surface_temperature": 25.208,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.317,
+        "sea_surface_temperature": 25.429,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.788,
+        "sea_surface_temperature": 25.462,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.2,
+        "sea_surface_temperature": 25.454,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.308,
+        "sea_surface_temperature": 25.525,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.908,
+        "sea_surface_temperature": 25.546,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.167,
+        "sea_surface_temperature": 25.6,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.1,
+        "sea_surface_temperature": 25.071,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 13.262,
+        "sea_surface_temperature": 24.212,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.033,
+        "sea_surface_temperature": 23.312,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.3,
+        "sea_surface_temperature": 22.825,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.017,
+        "sea_surface_temperature": 22.817,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.317,
+        "sea_surface_temperature": 22.708,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.225,
+        "sea_surface_temperature": 22.429,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.229,
+        "sea_surface_temperature": 22.167,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.621,
+        "sea_surface_temperature": 22.058,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.587,
+        "sea_surface_temperature": 22.117,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.975,
+        "sea_surface_temperature": 22.096,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.983,
+        "sea_surface_temperature": 22.058,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.017,
+        "sea_surface_temperature": 22.217,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.438,
+        "sea_surface_temperature": 22.308,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.558,
+        "sea_surface_temperature": 22.85,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "深圳市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.521,
+        "sea_surface_temperature": 23.058,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "珠海市": [
+      {
+        "date": "2026-11-06",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 26.246,
+        "sea_surface_temperature": 27.804,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.946,
+        "sea_surface_temperature": 27.767,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 26.154,
+        "sea_surface_temperature": 27.608,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.158,
+        "sea_surface_temperature": 27.104,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.433,
+        "sea_surface_temperature": 25.637,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.517,
+        "sea_surface_temperature": 24.717,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.425,
+        "sea_surface_temperature": 24.571,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.008,
+        "sea_surface_temperature": 24.808,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.871,
+        "sea_surface_temperature": 24.867,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.592,
+        "sea_surface_temperature": 24.962,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.596,
+        "sea_surface_temperature": 25.087,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.717,
+        "sea_surface_temperature": 25.179,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.508,
+        "sea_surface_temperature": 25.329,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.425,
+        "sea_surface_temperature": 24.604,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 14.858,
+        "sea_surface_temperature": 23.667,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.967,
+        "sea_surface_temperature": 22.596,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.079,
+        "sea_surface_temperature": 22.167,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.304,
+        "sea_surface_temperature": 22.333,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.542,
+        "sea_surface_temperature": 22.371,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.183,
+        "sea_surface_temperature": 21.796,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.442,
+        "sea_surface_temperature": 21.446,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.95,
+        "sea_surface_temperature": 21.337,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.95,
+        "sea_surface_temperature": 21.413,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.45,
+        "sea_surface_temperature": 21.429,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.0,
+        "sea_surface_temperature": 21.554,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.883,
+        "sea_surface_temperature": 21.863,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.571,
+        "sea_surface_temperature": 22.221,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.35,
+        "sea_surface_temperature": 23.033,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "珠海市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.542,
+        "sea_surface_temperature": 23.258,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "惠州市": [
+      {
+        "date": "2026-11-06",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 26.346,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.692,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 26.163,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.829,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.6,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.004,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.75,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.163,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.596,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.746,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.004,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.304,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.512,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.7,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 13.463,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.029,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.454,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.258,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.504,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.104,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.321,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.654,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.571,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.358,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.55,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.238,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.917,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.717,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "惠州市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.521,
+        "sea_surface_temperature": null,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "汕头市": [
+      {
+        "date": "2026-11-06",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.996,
+        "sea_surface_temperature": 26.379,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 24.958,
+        "sea_surface_temperature": 26.117,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 25.679,
+        "sea_surface_temperature": 25.879,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.837,
+        "sea_surface_temperature": 25.754,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.158,
+        "sea_surface_temperature": 24.996,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.017,
+        "sea_surface_temperature": 24.183,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.329,
+        "sea_surface_temperature": 24.021,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.387,
+        "sea_surface_temperature": 24.113,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.342,
+        "sea_surface_temperature": 24.171,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.158,
+        "sea_surface_temperature": 24.392,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.887,
+        "sea_surface_temperature": 24.312,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.992,
+        "sea_surface_temperature": 24.296,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 22.671,
+        "sea_surface_temperature": 24.5,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.6,
+        "sea_surface_temperature": 24.267,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 15.175,
+        "sea_surface_temperature": 23.642,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 16.104,
+        "sea_surface_temperature": 22.917,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.196,
+        "sea_surface_temperature": 22.225,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.342,
+        "sea_surface_temperature": 22.087,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.188,
+        "sea_surface_temperature": 22.167,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.242,
+        "sea_surface_temperature": 21.729,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 17.6,
+        "sea_surface_temperature": 21.379,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.087,
+        "sea_surface_temperature": 21.783,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.133,
+        "sea_surface_temperature": 21.825,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 18.613,
+        "sea_surface_temperature": 21.583,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 19.038,
+        "sea_surface_temperature": 21.304,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 20.163,
+        "sea_surface_temperature": 21.525,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 21.858,
+        "sea_surface_temperature": 21.833,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.558,
+        "sea_surface_temperature": 22.65,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "汕头市",
+        "province": "广东",
+        "group": "南海北部",
+        "temperature_2m": 23.129,
+        "sea_surface_temperature": 22.863,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "陵水县": [
+      {
+        "date": "2026-11-06",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.808,
+        "sea_surface_temperature": 28.887,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.538,
+        "sea_surface_temperature": 28.821,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.429,
+        "sea_surface_temperature": 28.8,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.571,
+        "sea_surface_temperature": 28.558,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 22.6,
+        "sea_surface_temperature": 27.604,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.208,
+        "sea_surface_temperature": 27.067,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.258,
+        "sea_surface_temperature": 27.029,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.962,
+        "sea_surface_temperature": 27.254,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.054,
+        "sea_surface_temperature": 27.358,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.45,
+        "sea_surface_temperature": 27.463,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.5,
+        "sea_surface_temperature": 27.717,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.438,
+        "sea_surface_temperature": 27.967,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.154,
+        "sea_surface_temperature": 28.146,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.379,
+        "sea_surface_temperature": 27.917,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.137,
+        "sea_surface_temperature": 27.5,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 22.033,
+        "sea_surface_temperature": 26.962,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.025,
+        "sea_surface_temperature": 26.721,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.079,
+        "sea_surface_temperature": 26.962,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.779,
+        "sea_surface_temperature": 27.163,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 21.508,
+        "sea_surface_temperature": 26.738,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 22.217,
+        "sea_surface_temperature": 26.125,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.917,
+        "sea_surface_temperature": 26.108,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.0,
+        "sea_surface_temperature": 25.942,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.958,
+        "sea_surface_temperature": 25.679,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.729,
+        "sea_surface_temperature": 25.75,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.983,
+        "sea_surface_temperature": 25.871,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.587,
+        "sea_surface_temperature": 26.054,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.508,
+        "sea_surface_temperature": 26.267,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "陵水县",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.762,
+        "sea_surface_temperature": 26.529,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ],
+    "三亚市": [
+      {
+        "date": "2026-11-06",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 27.233,
+        "sea_surface_temperature": 28.758,
+        "generated_at": "2026-11-06T07:06:49+00:00"
+      },
+      {
+        "date": "2026-11-07",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.642,
+        "sea_surface_temperature": 28.717,
+        "generated_at": "2026-11-07T06:19:39+00:00"
+      },
+      {
+        "date": "2026-11-08",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.946,
+        "sea_surface_temperature": 28.671,
+        "generated_at": "2026-11-08T06:25:20+00:00"
+      },
+      {
+        "date": "2026-11-09",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.929,
+        "sea_surface_temperature": 28.483,
+        "generated_at": "2026-11-09T06:58:52+00:00"
+      },
+      {
+        "date": "2026-11-10",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.221,
+        "sea_surface_temperature": 27.821,
+        "generated_at": "2026-11-10T07:35:15+00:00"
+      },
+      {
+        "date": "2026-11-11",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.758,
+        "sea_surface_temperature": 27.317,
+        "generated_at": "2026-11-11T06:52:35+00:00"
+      },
+      {
+        "date": "2026-11-12",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.979,
+        "sea_surface_temperature": 27.067,
+        "generated_at": "2026-11-12T07:29:32+00:00"
+      },
+      {
+        "date": "2026-11-13",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.208,
+        "sea_surface_temperature": 27.092,
+        "generated_at": "2026-11-13T07:00:41+00:00"
+      },
+      {
+        "date": "2026-11-14",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.296,
+        "sea_surface_temperature": 27.387,
+        "generated_at": "2026-11-14T06:49:31+00:00"
+      },
+      {
+        "date": "2026-11-15",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.358,
+        "sea_surface_temperature": 27.467,
+        "generated_at": "2026-11-15T06:59:43+00:00"
+      },
+      {
+        "date": "2026-11-16",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.929,
+        "sea_surface_temperature": 27.725,
+        "generated_at": "2026-11-16T06:56:43+00:00"
+      },
+      {
+        "date": "2026-11-17",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.425,
+        "sea_surface_temperature": 27.958,
+        "generated_at": "2026-11-17T08:16:22+00:00"
+      },
+      {
+        "date": "2026-11-18",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 26.454,
+        "sea_surface_temperature": 28.104,
+        "generated_at": "2026-11-18T07:46:49+00:00"
+      },
+      {
+        "date": "2026-11-19",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.938,
+        "sea_surface_temperature": 28.092,
+        "generated_at": "2026-11-19T07:42:55+00:00"
+      },
+      {
+        "date": "2026-11-20",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.212,
+        "sea_surface_temperature": 27.992,
+        "generated_at": "2026-11-20T07:34:32+00:00"
+      },
+      {
+        "date": "2026-11-21",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 22.954,
+        "sea_surface_temperature": 27.625,
+        "generated_at": "2026-11-21T07:30:29+00:00"
+      },
+      {
+        "date": "2026-11-22",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.429,
+        "sea_surface_temperature": 27.458,
+        "generated_at": "2026-11-22T07:11:21+00:00"
+      },
+      {
+        "date": "2026-11-23",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.479,
+        "sea_surface_temperature": 27.479,
+        "generated_at": "2026-11-23T07:57:51+00:00"
+      },
+      {
+        "date": "2026-11-24",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.488,
+        "sea_surface_temperature": 27.767,
+        "generated_at": "2026-11-24T10:10:41+00:00"
+      },
+      {
+        "date": "2026-11-25",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 22.613,
+        "sea_surface_temperature": 27.521,
+        "generated_at": "2026-11-25T08:56:17+00:00"
+      },
+      {
+        "date": "2026-11-26",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 23.767,
+        "sea_surface_temperature": 27.2,
+        "generated_at": "2026-11-26T08:41:47+00:00"
+      },
+      {
+        "date": "2026-11-27",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.621,
+        "sea_surface_temperature": 27.3,
+        "generated_at": "2026-11-27T08:52:36+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.7,
+        "sea_surface_temperature": 27.333,
+        "generated_at": "2026-11-28T08:12:59+00:00"
+      },
+      {
+        "date": "2026-11-29",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 24.467,
+        "sea_surface_temperature": 26.717,
+        "generated_at": "2026-11-29T07:48:19+00:00"
+      },
+      {
+        "date": "2026-11-30",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.158,
+        "sea_surface_temperature": 26.475,
+        "generated_at": "2026-11-30T08:47:35+00:00"
+      },
+      {
+        "date": "2026-12-01",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.471,
+        "sea_surface_temperature": 26.467,
+        "generated_at": "2026-12-01T16:22:00+00:00"
+      },
+      {
+        "date": "2026-12-02",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.829,
+        "sea_surface_temperature": 26.571,
+        "generated_at": "2026-12-02T21:49:03+00:00"
+      },
+      {
+        "date": "2026-12-04",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.933,
+        "sea_surface_temperature": 26.767,
+        "generated_at": "2026-12-04T01:17:52+00:00"
+      },
+      {
+        "date": "2026-12-05",
+        "city": "三亚市",
+        "province": "海南",
+        "group": "南海",
+        "temperature_2m": 25.933,
+        "sea_surface_temperature": 27.038,
+        "generated_at": "2026-12-05T08:09:45+00:00"
+      }
+    ]
+  }
+}
